@@ -1,0 +1,63 @@
+.admin-requests-container {
+  padding: 20px;
+  font-family: 'Lucida', sans-serif;
+  background-color: #F5F5F5;
+  color: #333333;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333333;
+}
+
+.requests-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #FFFFFF;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.requests-table th,
+.requests-table td {
+  padding: 12px 15px;
+  border: 1px solid #E0E0E0;
+  text-align: center;
+}
+
+.requests-table th {
+  background-color: #28A745;
+  color: white;
+  font-weight: bold;
+}
+
+.requests-table tr:nth-child(even) {
+  background-color: #F8F9FA;
+}
+
+.requests-table tr:nth-child(odd) {
+  background-color: #FFFFFF;
+}
+
+.requests-table button {
+  margin: 5px;
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+}
+
+.requests-table button:first-child {
+  background-color: #28A745;
+}
+
+.requests-table button:last-child {
+  background-color: #DC3545;
+}
+
+.requests-table button:hover {
+  opacity: 0.8;
+}
